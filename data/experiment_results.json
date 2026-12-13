@@ -1,0 +1,352 @@
+{
+  "environment": {
+    "python_version": "3.12.10",
+    "qiskit_version": "2.6.3",
+    "qiskit_aer_version": "0.18.4"
+  },
+  "classical_benchmarks": {
+    "rsa_oaep": {
+      "1024": {
+        "runtime_s": 0.0795,
+        "verified_match": true,
+        "max_oaep_bytes": 62
+      },
+      "2048": {
+        "runtime_s": 0.7473,
+        "verified_match": true,
+        "max_oaep_bytes": 190
+      },
+      "3072": {
+        "runtime_s": 1.0491,
+        "verified_match": true,
+        "max_oaep_bytes": 318
+      }
+    },
+    "aes_gcm": {
+      "128": {
+        "runtime_s": 0.02155,
+        "verified_match": true,
+        "tamper_rejected": true
+      },
+      "256": {
+        "runtime_s": 0.00018,
+        "verified_match": true,
+        "tamper_rejected": true
+      }
+    }
+  },
+  "shor_experiments": {
+    "shots_per_trial": 512,
+    "num_seeds": 20,
+    "ideal_bases_n15": {
+      "2": {
+        "depth": 33,
+        "gates": 75,
+        "trial_recovery_rate": 1.0,
+        "trial_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.74775390625
+      },
+      "4": {
+        "depth": 24,
+        "gates": 66,
+        "trial_recovery_rate": 1.0,
+        "trial_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.50146484375
+      },
+      "7": {
+        "depth": 36,
+        "gates": 79,
+        "trial_recovery_rate": 1.0,
+        "trial_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.74775390625
+      },
+      "8": {
+        "depth": 33,
+        "gates": 75,
+        "trial_recovery_rate": 1.0,
+        "trial_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.74775390625
+      },
+      "11": {
+        "depth": 28,
+        "gates": 70,
+        "trial_recovery_rate": 1.0,
+        "trial_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.50146484375
+      },
+      "13": {
+        "depth": 36,
+        "gates": 79,
+        "trial_recovery_rate": 1.0,
+        "trial_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.74775390625
+      }
+    },
+    "noise_sweep_a7_ncount6": [
+      {
+        "p2": 0.0,
+        "transpiled_depth": 32,
+        "top_nonzero_peak_recovery_rate": 1.0,
+        "top_peak_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.74775390625,
+        "std_valid_shot_fraction": 0.017746079472136186
+      },
+      {
+        "p2": 0.001,
+        "transpiled_depth": 196,
+        "top_nonzero_peak_recovery_rate": 1.0,
+        "top_peak_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.711328125,
+        "std_valid_shot_fraction": 0.00120231838134979
+      },
+      {
+        "p2": 0.003,
+        "transpiled_depth": 196,
+        "top_nonzero_peak_recovery_rate": 1.0,
+        "top_peak_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.67744140625,
+        "std_valid_shot_fraction": 0.0014553902741613178
+      },
+      {
+        "p2": 0.005,
+        "transpiled_depth": 196,
+        "top_nonzero_peak_recovery_rate": 1.0,
+        "top_peak_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.64765625,
+        "std_valid_shot_fraction": 0.002139541240254555
+      },
+      {
+        "p2": 0.01,
+        "transpiled_depth": 196,
+        "top_nonzero_peak_recovery_rate": 1.0,
+        "top_peak_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.56015625,
+        "std_valid_shot_fraction": 0.002658425966323127
+      },
+      {
+        "p2": 0.02,
+        "transpiled_depth": 196,
+        "top_nonzero_peak_recovery_rate": 1.0,
+        "top_peak_ci95": [
+          0.8388698745050668,
+          0.9999999999999999
+        ],
+        "mean_valid_shot_fraction": 0.47177734375,
+        "std_valid_shot_fraction": 0.0026489687112812486
+      }
+    ],
+    "representative_a7_counts": {
+      "10000000": 275,
+      "00000000": 229,
+      "11000000": 256,
+      "01000000": 264
+    }
+  },
+  "grover_experiments": {
+    "shots_per_trial": 512,
+    "num_seeds": 20,
+    "noise_sweep": {
+      "n3": [
+        {
+          "p2": 0.0,
+          "transpiled_depth": 14,
+          "mean_target_prob": 0.94580078125,
+          "std_target_prob": 0.009070113457741726,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.001,
+          "transpiled_depth": 50,
+          "mean_target_prob": 0.92099609375,
+          "std_target_prob": 0.00812677402665944,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.003,
+          "transpiled_depth": 50,
+          "mean_target_prob": 0.87958984375,
+          "std_target_prob": 0.010532683404080078,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.005,
+          "transpiled_depth": 50,
+          "mean_target_prob": 0.83828125,
+          "std_target_prob": 0.011848242881330547,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.01,
+          "transpiled_depth": 50,
+          "mean_target_prob": 0.7427734375,
+          "std_target_prob": 0.018562530804178762,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.02,
+          "transpiled_depth": 50,
+          "mean_target_prob": 0.59677734375,
+          "std_target_prob": 0.020489202865949453,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.05,
+          "transpiled_depth": 50,
+          "mean_target_prob": 0.319921875,
+          "std_target_prob": 0.01777236432199582,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        }
+      ],
+      "n4": [
+        {
+          "p2": 0.0,
+          "transpiled_depth": 20,
+          "mean_target_prob": 0.9611328125,
+          "std_target_prob": 0.009289373908894151,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.001,
+          "transpiled_depth": 161,
+          "mean_target_prob": 0.89150390625,
+          "std_target_prob": 0.009149455045325876,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.003,
+          "transpiled_depth": 161,
+          "mean_target_prob": 0.76708984375,
+          "std_target_prob": 0.017741553421251943,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.005,
+          "transpiled_depth": 161,
+          "mean_target_prob": 0.664453125,
+          "std_target_prob": 0.023036593101205878,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.01,
+          "transpiled_depth": 161,
+          "mean_target_prob": 0.45830078125,
+          "std_target_prob": 0.02012137874709397,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.02,
+          "transpiled_depth": 161,
+          "mean_target_prob": 0.237109375,
+          "std_target_prob": 0.017485363798412343,
+          "top_state_hit_rate": 1.0,
+          "top_hit_ci95": [
+            0.8388698745050668,
+            0.9999999999999999
+          ]
+        },
+        {
+          "p2": 0.05,
+          "transpiled_depth": 161,
+          "mean_target_prob": 0.0759765625,
+          "std_target_prob": 0.010807869620986526,
+          "top_state_hit_rate": 0.25,
+          "top_hit_ci95": [
+            0.11186005278940309,
+            0.4687050099580636
+          ]
+        }
+      ]
+    },
+    "representative_n3_counts": {
+      "101": 986,
+      "110": 7,
+      "001": 4,
+      "111": 7,
+      "010": 6,
+      "000": 3,
+      "100": 5,
+      "011": 6
+    }
+  }
+}
